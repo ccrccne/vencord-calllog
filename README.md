@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://ccrccne.github.io/mochicord/"><img src="https://raw.githubusercontent.com/ccrccne/mochicord/main/web/banner.png" width="720" alt="Mochicord: tus plugins, en los dos Discord"></a></p>
 
-> **CallLog viene incluido en [Mochicord](https://ccrccne.github.io/mochicord/)**, mi propio programa de plugins para el Discord normal y Discord Phoenix. Lo activas con un botón, junto a mis otros plugins y cientos más. La descarga estará muy pronto en [su página](https://ccrccne.github.io/mochicord/).
+> **CallLog viene incluido en [Mochicord](https://ccrccne.github.io/mochicord/)**, mi propio programa de plugins para el Discord normal y Discord Phoenix. Lo activas con un botón, junto a mis otros plugins y cientos más. [Descarga la beta aquí](https://ccrccne.github.io/mochicord/).
 
 Anota quién entra y sale de las llamadas de tus servidores aunque tú no estés en ellas: a qué hora, cuánto tiempo se quedó, si transmitió pantalla, prendió la cámara o se silenció, y qué sonidos del panel usó.
 
